@@ -1,0 +1,326 @@
+*{box-sizing:border-box} :root{--forest:#173b32;--deep:#102b25;--cream:#f5f0e5;--paper:#fffaf0;--red:#b63b35;--gold:#c5a56b;--ink:#26332e;--muted:#7e877f}
+html{scroll-behavior:smooth}body{margin:0;background:#f4f1e9;color:var(--ink);font-family:"DM Sans",sans-serif}button,input,textarea,select{font:inherit}.topbar{height:76px;padding:0 clamp(20px,6vw,90px);display:flex;align-items:center;justify-content:space-between;background:var(--forest);color:#fff}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-size:12px;letter-spacing:2px}.brand b{font-weight:700}.brand-mark{font-size:24px;color:#d9bd83}.top-note{font-size:9px;letter-spacing:2px;color:#d9d1bd}.lang-toggle{border:1px solid #688075;background:transparent;color:#fff;padding:9px 13px;border-radius:20px;font-size:10px;letter-spacing:1px;cursor:pointer}
+.intro{position:relative;overflow:hidden;text-align:center;background:var(--forest);color:#fff;padding:82px 20px 96px}.eyebrow{font-size:9px;letter-spacing:3px;font-weight:700;color:#c9b27f;text-align:center}.eyebrow span{display:inline-block;width:25px;height:1px;background:#9c8c66;vertical-align:middle;margin:0 10px}.eyebrow.left{text-align:left}.intro h1{font:600 clamp(46px,8vw,86px)/1.02 "Playfair Display",serif;letter-spacing:-2px;margin:25px 0 18px}.intro h1 em{color:#e0c58d;font-weight:500}.intro p{max-width:510px;margin:0 auto 28px;color:#d7ded6;line-height:1.7;font-size:14px}.primary-btn{display:inline-flex;align-items:center;justify-content:center;gap:26px;background:#d8bd82;color:#18352d;border:0;border-radius:3px;padding:15px 22px;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.7px;cursor:pointer;transition:.2s}.primary-btn:hover{background:#ead5a5;transform:translateY(-2px)}.primary-btn span{font-size:17px}.hero-sparkle{position:absolute;color:#d8bd82;opacity:.55}.s1{top:25%;left:13%;font-size:30px}.s2{right:14%;bottom:22%;font-size:25px}
+.studio{max-width:1180px;margin:auto;padding:75px 28px 90px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}.section-heading h2,.how h2{font:600 36px "Playfair Display",serif;margin:10px 0 0;color:#1c3a31}.step-pill{font-size:9px;letter-spacing:1.5px;color:#7e877f;border:1px solid #d9d5ca;padding:9px 12px;border-radius:20px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,.92fr);gap:45px;align-items:start}.controls{background:#fffdf8;border:1px solid #e7e1d5;padding:28px;border-radius:5px;box-shadow:0 12px 40px #26332e08}.control-group{margin-bottom:22px}.field-label{display:block;font-size:11px;font-weight:700;letter-spacing:.5px;margin-bottom:10px;color:#30463c}.style-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.style-option{border:1px solid #e6e0d5;background:#fff;padding:6px 6px 10px;text-align:left;border-radius:3px;cursor:pointer;color:var(--ink)}.style-option.selected{border:2px solid var(--forest);padding:5px 5px 9px;background:#f7f6ef}.style-thumb{height:84px;display:flex;align-items:center;justify-content:center;text-align:center;margin-bottom:8px;font:600 13px/1.1 "Playfair Display",serif}.classic-thumb{background:#1d4639;color:#e9d8aa;border:4px double #d2b97f}.modern-thumb{background:#d8e2d5;color:#294e3d;font:700 14px "DM Sans";letter-spacing:1px}.playful-thumb{background:#c34b3f;color:#fff2d9;font:700 14px "DM Sans";transform:none}.artistic-thumb{background:#d9e2e7;color:#435c6b;font-style:italic}.style-option b{display:block;font-size:10px}.style-option small{display:block;color:#8b918b;font-size:8px;margin-top:3px}.field-label+input,.control-group input:not([type=file]),textarea,select{width:100%;border:1px solid #deded5;background:#fff;padding:12px 13px;border-radius:3px;color:#26332e;outline:none;font-size:12px}.field-label+input:focus,textarea:focus,select:focus{border-color:#6c8b79}textarea{resize:vertical;line-height:1.55}.two-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field-foot{display:flex;justify-content:space-between;margin-top:7px;color:#92978f;font-size:9px}.text-btn{border:0;background:none;color:#52715e;text-decoration:underline;font-size:10px;cursor:pointer;padding:0}.upload-box{border:1px dashed #c8cfc5;padding:13px;display:flex;gap:12px;align-items:center;cursor:pointer;background:#fafaf6}.upload-box input{display:none}.upload-icon{width:32px;height:32px;border-radius:50%;background:#e8eee8;display:grid;place-items:center;color:#45644f;font-size:20px}.upload-box b,.upload-box small{display:block;font-size:10px}.upload-box small{color:#8b918b;margin-top:4px;font-size:9px}.remove-photo{margin-top:8px}.full{width:100%}.privacy-note{font-size:9px;line-height:1.5;color:#969b93;margin:12px 0 0}.preview-column{position:sticky;top:20px}.preview-top{font-size:9px;letter-spacing:2px;color:#7c877e;display:flex;align-items:center;gap:8px;margin-bottom:14px}.preview-dot{width:6px;height:6px;background:#7da27e;border-radius:50%}.card-wrap{padding:22px;background:#e9e6dc;border:1px solid #ded9cb;box-shadow:0 15px 40px #23362c12}.greeting-card{--card-accent:#b63b35;position:relative;overflow:hidden;min-height:470px;padding:38px 34px 30px;background:#1b493b;color:#f4e9cf;text-align:center;box-shadow:0 6px 20px #142d241c;display:flex;flex-direction:column;align-items:center}.greeting-card:before{content:"";position:absolute;inset:12px;border:1px solid #d3b77d;pointer-events:none}.card-border{position:absolute;inset:17px;border:1px solid #ffffff24;pointer-events:none}.card-topline,.card-footer{font-size:7px;letter-spacing:2px;color:#d5c18e;z-index:1}.card-recipient{font:italic 15px "Playfair Display",serif;margin-top:26px;z-index:1}.card-title{font:600 clamp(40px,5vw,58px)/.98 "Playfair Display",serif;margin:23px 0 18px;color:#f5e8c7;z-index:1}.card-title i{color:#e4c58b;font-weight:500}.card-message{white-space:pre-wrap;max-width:340px;font-size:10px;line-height:1.65;color:#f3ebda;z-index:1;max-height:145px;overflow:hidden}.card-signoff{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:20px;z-index:1}.card-signoff span{font-size:7px;letter-spacing:2px;color:#cbb781}.card-signoff b{font:italic 22px "Playfair Display",serif}.card-footer{margin-top:20px}.card-decoration{position:absolute;color:#d9bf83;opacity:.75}.deco-one{left:35px;top:40%;font-size:28px}.deco-two{right:36px;top:30%;font-size:20px}.card-photo{width:76px;height:76px;border-radius:50%;overflow:hidden;border:3px solid #d9bf83;margin-top:15px;z-index:2}.card-photo img{width:100%;height:100%;object-fit:cover}.greeting-card.modern{background:#e7e9dc;color:#234332}.greeting-card.modern:before{border:1px solid #45644c}.modern .card-topline,.modern .card-footer,.modern .card-signoff span{color:#54745d}.modern .card-title{color:#234332;font-family:"DM Sans",sans-serif;font-size:52px;letter-spacing:-3px}.modern .card-title i{color:#b8493e}.modern .card-message{color:#34493c}.modern .card-decoration{color:#b8493e}.greeting-card.playful{background:#b84339;color:#fff3dc}.playful:before{border:2px dashed #f2d9a5}.playful .card-title{font-family:"DM Sans",sans-serif;font-weight:700;font-size:50px}.playful .card-title i{color:#f5d78e}.playful .card-message{color:#fff3dc}.playful .card-topline,.playful .card-footer,.playful .card-signoff span{color:#f4d89e}.greeting-card.artistic{background:#dce5e6;color:#29495a}.artistic:before{border:1px solid #6e8b94}.artistic .card-title{color:#29495a}.artistic .card-title i{color:#b45b4e}.artistic .card-message{color:#3d5962}.artistic .card-topline,.artistic .card-footer,.artistic .card-signoff span{color:#557780}.artistic .card-decoration{color:#b45b4e}.preview-caption{text-align:center;color:#8d9188;font:italic 12px "Playfair Display",serif;margin:14px}.preview-caption span{color:#b99b61;margin:0 7px}.share-result{margin-top:20px;background:#fffdf8;border:1px solid #e2ddcf;padding:18px}.share-result>b{font:600 18px "Playfair Display";color:#244333}.share-url{display:flex;margin:12px 0;gap:6px}.share-url input{min-width:0;flex:1;border:1px solid #ddd;padding:10px;font-size:10px}.share-url button,.whatsapp-btn{border:0;background:#244b3b;color:#fff;padding:0 13px;font-size:10px;cursor:pointer}.whatsapp-btn{padding:11px 14px;background:#26764a;border-radius:3px}.share-result small{display:block;color:#8b918b;font-size:9px;margin-top:10px}
+.how{background:#e8e8dd;padding:75px 28px;text-align:center}.how h2{margin:14px 0 40px}.how-grid{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:35px;text-align:left}.how-grid span{color:#b18e52;font:italic 23px "Playfair Display"}.how-grid h3{font:600 19px "Playfair Display";margin:12px 0 6px;color:#214233}.how-grid p{font-size:12px;line-height:1.6;color:#727e74;margin:0}footer{background:#173b32;color:#d5d0bd;padding:24px 6vw;display:flex;justify-content:space-between;font-size:8px;letter-spacing:1.8px}
+.share-result[hidden],.card-photo[hidden],[hidden]{display:none!important}
+.receiver-page{min-height:100vh;background:radial-gradient(circle at 50% 20%,#285342,#102c25 70%);color:#fff}.receiver-main{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:38px 18px}.receiver-brand{font-size:10px;letter-spacing:3px;color:#d6c18e}.envelope-scene{position:relative;margin:auto;width:min(420px,90vw);height:330px;display:flex;align-items:end;justify-content:center}.envelope-hint{position:absolute;top:0;text-align:center;font:italic 22px "Playfair Display";color:#f2e4c6;line-height:1.6}.envelope-hint span{font:10px "DM Sans";letter-spacing:2px;text-transform:uppercase;color:#cbb77e}.envelope{position:relative;width:300px;height:190px;border:0;background:transparent;cursor:pointer;perspective:800px;filter:drop-shadow(0 18px 20px #0005)}.envelope-back{position:absolute;inset:0;background:#e6d7b7;border-radius:5px}.envelope-letter{position:absolute;z-index:1;left:22px;right:22px;bottom:18px;height:145px;background:#fff8e9;color:#315341;padding-top:35px;font:25px "Playfair Display";transition:transform 1s;box-shadow:0 0 10px #0002}.envelope-letter small{font:7px "DM Sans";letter-spacing:1px}.envelope-front{position:absolute;inset:0;background:#c94b40;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3;border-radius:0 0 5px 5px}.envelope-flap{position:absolute;inset:0;background:#e3b77a;clip-path:polygon(0 0,100% 0,50% 63%);z-index:4;transform-origin:top;transition:transform .8s}.wax-seal{position:absolute;z-index:5;left:calc(50% - 20px);top:83px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#9e302d;color:#f2d7a1;border:2px solid #d9a86f;font-size:20px;transition:opacity .3s}.envelope.open .envelope-flap{transform:rotateX(180deg);z-index:0}.envelope.open .envelope-letter{transform:translateY(-130px);z-index:6}.envelope.open .wax-seal{opacity:0}.received-card-wrap{width:min(520px,94vw);margin:50px auto 0;text-align:center;animation:appear .9s ease both}.received-card-wrap .greeting-card{min-height:500px}.receiver-note{font:italic 15px "Playfair Display";color:#e2d2ad}.create-own{display:inline-block;color:#d8bd82;text-decoration:none;font-size:11px;margin-top:12px}@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:850px){.workspace{grid-template-columns:1fr;gap:32px}.preview-column{position:static;grid-row:1}.controls{grid-row:2}.greeting-card{min-height:440px}.section-heading{align-items:start;gap:15px;flex-direction:column}.step-pill{display:none}}
+@media(max-width:520px){.topbar{height:62px;padding:0 16px}.top-note{display:none}.intro{padding:65px 20px 75px}.intro h1{font-size:54px}.studio{padding:55px 15px}.controls{padding:19px}.style-grid{gap:5px}.style-thumb{height:65px;font-size:11px}.style-option b{font-size:9px}.style-option small{font-size:7px}.two-fields{gap:9px}.card-wrap{padding:12px}.greeting-card{min-height:410px;padding:30px 24px 24px}.card-message{font-size:9px;max-height:135px}.card-title{font-size:47px}.how{padding:60px 22px}.how h2{font-size:29px}.how-grid{grid-template-columns:1fr;gap:24px}footer{gap:10px;flex-wrap:wrap;font-size:7px}}
+
+/* Christmas Studio v1.0 — playful editorial refresh */
+:root{--forest:#20264b;--deep:#171b38;--cream:#fff5e8;--paper:#fffaf2;--red:#ff5b4d;--gold:#ffc94a;--ink:#20233b;--muted:#77778a}
+body{background:#fff7ec;color:#20233b}
+.topbar{background:#20264b;border-bottom:3px solid #ffc94a}
+.brand-mark{color:#ffca4a;animation:studioSpin 12s linear infinite}
+.top-note{color:#c9d0ff}
+.lang-toggle{border-color:#8189c0}
+.intro{background:#20264b;padding:82px 20px 100px;isolation:isolate}
+.intro:before{content:"";position:absolute;width:390px;height:390px;border-radius:50%;background:#ff6658;left:-170px;top:-210px;z-index:-1;opacity:.95}
+.intro:after{content:"✳";position:absolute;right:8%;bottom:-60px;font-size:260px;line-height:1;color:#ffc94a;opacity:.95;transform:rotate(-12deg);z-index:-1}
+.intro .eyebrow{color:#ffd36a}
+.intro h1{font:700 clamp(54px,8vw,88px)/.94 "DM Sans",sans-serif;letter-spacing:-5px;margin:24px 0 20px;text-transform:uppercase}
+.intro h1 em{font-family:"Playfair Display",serif;font-weight:500;color:#ffca4a;text-transform:none;letter-spacing:-3px}
+.intro p{max-width:530px;color:#e4e5f6;font-size:14px;line-height:1.7}
+.primary-btn{background:#ffca4a;color:#20264b;border-radius:2px;font-weight:800;box-shadow:4px 4px 0 #ff6658;transition:transform .2s,box-shadow .2s}
+.primary-btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #ff6658}
+.hero-sparkle{color:#ffca4a}
+.studio{background:#fff7ec}
+.section-heading h2,.how h2{font-family:"DM Sans",sans-serif;font-weight:800;letter-spacing:-1.5px;color:#20264b}
+.eyebrow.left{color:#ef6255}
+.step-pill{border-color:#f1c7a6;color:#6d6381;background:#fffaf3}
+.controls{border:2px solid #20264b;border-radius:3px;box-shadow:8px 8px 0 #f5d6b5}
+.style-option{border-radius:2px;border-color:#e6d7c8}
+.style-option.selected{border:2px solid #20264b;background:#fff2dc}
+.classic-thumb{background:#20264b;color:#ffdb8a;border-color:#ffca4a}
+.modern-thumb{background:#c9dcff;color:#20264b}
+.playful-thumb{background:#ff6658;color:#fff4dc}
+.artistic-thumb{background:#f5c4db;color:#4c3156}
+.field-label{color:#30365e}
+.field-label+input:focus,textarea:focus,select:focus{border-color:#ef6255;box-shadow:0 0 0 3px #ef62551c}
+.upload-box{background:#fff9ef;border-color:#e6b78e}
+.upload-icon{background:#ffe2d6;color:#b94445}
+.greeting-card{border-radius:2px;box-shadow:7px 8px 0 #20264b22}
+.greeting-card:after{content:"";position:absolute;width:95px;height:95px;border-radius:50%;right:-35px;top:-35px;background:var(--card-accent,#ffca4a);opacity:.95;mix-blend-mode:screen}
+.greeting-card.classic{background:#20264b;color:#fff3d9}
+.greeting-card.classic:before{border:1px solid #ffc94a}
+.greeting-card.modern{background:#c9dcff;color:#20264b}
+.greeting-card.modern:before{border:2px solid #20264b}
+.greeting-card.playful{background:#ff6658;color:#fff8e8}
+.greeting-card.playful:before{border:2px dashed #ffe2a3}
+.greeting-card.artistic{background:#f5c4db;color:#4c3156}
+.greeting-card.artistic:before{border:1px solid #794c76}
+.card-decoration{animation:floaty 4s ease-in-out infinite}
+.deco-two{animation-delay:-1.5s}
+.preview-caption{color:#76677b}
+.share-result{border:2px solid #20264b;box-shadow:5px 5px 0 #f5d6b5}
+.whatsapp-btn{background:#1e9b61}
+.how{background:#ffe8d6}
+.how h2{color:#20264b}
+.how-grid span{color:#ed6256}
+.how-grid h3{color:#30365e}
+footer{background:#20264b;color:#f7e9d8;border-top:4px solid #ffc94a}
+footer .credit{flex-basis:100%;text-align:center;color:#c9d0ff;font-size:9px;letter-spacing:.6px;margin-top:8px}
+/* Receiver reveal */
+.receiver-page{background:radial-gradient(circle at 50% 20%,#39427d,#171b38 72%)}
+.receiver-brand{color:#ffcf67}
+.envelope{transition:transform .25s}
+.envelope:hover{transform:translateY(-5px) rotate(-1deg)}
+.envelope-back{background:#fff0d7}
+.envelope-front{background:#ff6658}
+.envelope-flap{background:#ffc94a}
+.wax-seal{background:#20264b;border-color:#ffcf67;color:#ffcf67}
+.receiver-note{color:#ffdf9a}
+.create-own{color:#ffcf67}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(8deg)}}
+@keyframes studioSpin{to{transform:rotate(360deg)}}
+@media(max-width:520px){.intro h1{font-size:clamp(48px,13vw,66px);letter-spacing:-3px}.intro:after{font-size:170px;right:-25px;bottom:-40px}.controls{box-shadow:5px 5px 0 #f5d6b5}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* v0.4 — more snowfall, stronger accent shape, versioned build */
+.greeting-card{isolation:isolate}
+.greeting-card:after{z-index:0;width:225px;height:225px;right:-92px;top:-98px;opacity:1;mix-blend-mode:normal;clip-path:circle(50% at 50% 50%);transition:background .35s ease}
+.greeting-card .card-border,.greeting-card .card-topline,.greeting-card .card-photo,.greeting-card .card-recipient,.greeting-card .card-title,.greeting-card .card-message,.greeting-card .card-signoff,.greeting-card .card-footer{position:relative;z-index:2}
+.greeting-card .card-decoration{z-index:2}
+.greeting-card .card-border{position:absolute;z-index:3}
+.snowfall{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;color:var(--card-accent,#ffd34e);opacity:.62}
+.snowfall span{position:absolute;top:-12%;font-size:17px;animation:snowDrift 9s linear infinite;filter:drop-shadow(0 1px 1px #0001)}
+.snowfall span:nth-child(1){left:12%;font-size:17px;animation-duration:10s;animation-delay:-7s}
+.snowfall span:nth-child(2){left:29%;font-size:11px;animation-duration:13s;animation-delay:-3s}
+.snowfall span:nth-child(3){left:53%;font-size:20px;animation-duration:11s;animation-delay:-9s}
+.snowfall span:nth-child(4){left:72%;font-size:13px;animation-duration:14s;animation-delay:-5s}
+.snowfall span:nth-child(5){left:88%;font-size:18px;animation-duration:12s;animation-delay:-1s}
+.snowfall span:nth-child(6){left:42%;font-size:10px;animation-duration:15s;animation-delay:-11s}
+.snowfall span:nth-child(7){left:63%;font-size:15px;animation-duration:10.5s;animation-delay:-4s}
+.snowfall span:nth-child(8){left:20%;font-size:12px;animation-duration:12.5s;animation-delay:-8s}
+.snowfall span:nth-child(9){left:80%;font-size:22px;animation-duration:16s;animation-delay:-6s}
+.snowfall span:nth-child(10){left:36%;font-size:14px;animation-duration:11.5s;animation-delay:-2s}
+.snowfall span:nth-child(11){left:58%;font-size:9px;animation-duration:14.5s;animation-delay:-10s}
+.snowfall span:nth-child(12){left:94%;font-size:16px;animation-duration:13.5s;animation-delay:-5s}
+.snowfall span:nth-child(7){left:63%;font-size:15px;animation-duration:10.5s;animation-delay:-4s}
+@keyframes snowDrift{0%{transform:translate3d(0,-10px,0) rotate(0deg);opacity:0}12%{opacity:.9}50%{transform:translate3d(16px,250px,0) rotate(150deg)}100%{transform:translate3d(-12px,560px,0) rotate(320deg);opacity:0}}
+@media(max-width:520px){.greeting-card:after{width:180px;height:180px;right:-78px;top:-78px}}
+@media(prefers-reduced-motion:reduce){.snowfall span{animation:none;top:18%}}
+
+/* v0.4 release marker */
+
+/* v0.5 — generated classical colour harmonies */
+.palette-controls{padding:16px;background:#f5f3ec;border:1px solid #e7e1d5;border-radius:6px}
+.hue-control{display:flex;justify-content:space-between;align-items:center;margin:14px 0 7px;font-size:10px;font-weight:700;color:#53645a}
+.hue-control output{font-variant-numeric:tabular-nums;color:#26332e}
+.hue-slider{appearance:none;width:100%;height:12px;border-radius:20px;background:linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00);outline:none;padding:0!important;border:0!important;cursor:pointer}
+.hue-slider::-webkit-slider-thumb{appearance:none;width:21px;height:21px;border-radius:50%;background:#fff;border:3px solid #26332e;box-shadow:0 1px 5px #0003}
+.hue-slider::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #26332e;box-shadow:0 1px 5px #0003}
+.palette-actions{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:9px;color:#858a80}
+.palette-actions button{font-weight:700;text-decoration:none}
+.greeting-card.palette-active{background:var(--palette-bg)!important;color:var(--palette-text)!important;transition:background .25s ease}
+.greeting-card.palette-active:before,.greeting-card.palette-active .card-border{border-color:var(--palette-line)!important}
+.greeting-card.palette-active .card-title,.greeting-card.palette-active .card-message{color:var(--palette-text)!important}
+.greeting-card.palette-active .card-title i,.greeting-card.palette-active .card-decoration,.greeting-card.palette-active .snowfall{color:var(--palette-accent)!important}
+.greeting-card.palette-active .card-topline,.greeting-card.palette-active .card-footer,.greeting-card.palette-active .card-signoff span{color:var(--palette-line)!important}
+.greeting-card.palette-active:after{background:var(--palette-accent)!important}
+.greeting-card.palette-active .card-photo{border-color:var(--palette-line)!important}
+@media(max-width:520px){.palette-controls{padding:13px}}
+
+/* v0.6 — compact visual colour-harmony picker */
+.harmony-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+.harmony-picker{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.harmony-option{width:42px;height:42px;border:1px solid transparent;border-radius:7px;background:#fff;display:grid;place-items:center;padding:2px;cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
+.harmony-option:hover{transform:translateY(-2px);background:#fff}
+.harmony-option.selected{border-color:#26332e;background:#fff;box-shadow:0 0 0 1px #26332e inset}
+.harmony-option svg{width:36px;height:36px;overflow:visible}
+.harmony-option .wheel{fill:#f7f7f5;stroke:#aeb3b0;stroke-width:1.4}
+.harmony-option .dot{fill:#26332e;stroke:#fff;stroke-width:.7}
+.palette-controls .hue-control{margin:13px 0 7px}
+.palette-swatches{display:flex;gap:5px;margin-top:10px;height:9px}
+.palette-swatches span{flex:1;border-radius:20px;border:1px solid #00000012;transition:background .2s}
+
+
+/* v0.7 — individual graphic identity for each card style */
+.greeting-card:after{display:none!important}
+.accent-shape{position:absolute;display:block;pointer-events:none;z-index:0;background:var(--card-accent,#e6bd75);opacity:.92;transition:background .3s,transform .4s}
+.accent-top{width:88px;height:88px;right:-30px;top:-32px;animation:accentTurn 64s linear infinite}
+.accent-bottom{width:34px;height:34px;left:22px;bottom:22px;opacity:.78;animation:accentTurn 82s linear infinite reverse}
+/* Heritage: a soft four-point star */
+.greeting-card.classic .accent-top,.greeting-card.classic .accent-bottom{clip-path:polygon(50% 0,61% 38%,100% 50%,61% 62%,50% 100%,39% 62%,0 50%,39% 38%)}
+.greeting-card.classic .accent-top{transform:rotate(12deg)}
+/* Modern: clean geometric squares */
+.greeting-card.modern .accent-top,.greeting-card.modern .accent-bottom{border-radius:3px;clip-path:none;transform:rotate(18deg)}
+.greeting-card.modern .accent-bottom{transform:rotate(18deg);width:43px;height:43px}
+/* Playful: energetic starburst */
+.greeting-card.playful .accent-top,.greeting-card.playful .accent-bottom{clip-path:polygon(50% 0,60% 28%,82% 10%,76% 38%,100% 50%,76% 62%,88% 88%,60% 72%,50% 100%,40% 72%,12% 88%,24% 62%,0 50%,24% 38%,12% 12%,40% 28%)}
+.greeting-card.playful .accent-top{transform:rotate(-10deg)}
+/* Artistic: a field of polka dots, clipped into a generous circle */
+.greeting-card.artistic .accent-top{border-radius:50%;background-color:transparent;background-image:radial-gradient(var(--card-accent,#e6bd75) 22%,transparent 24%);background-size:16px 16px;clip-path:circle(50%);right:-20px;top:-20px;width:82px;height:82px}
+.greeting-card.artistic .accent-bottom{border-radius:50%;background-color:transparent;background-image:radial-gradient(var(--card-accent,#e6bd75) 22%,transparent 24%);background-size:9px 9px;width:32px;height:32px}
+/* Keep typography and card content above the graphic accents */
+.greeting-card>*:not(.card-border):not(.accent-shape):not(.snowfall){position:relative;z-index:2}
+.greeting-card .card-decoration{z-index:3}
+@media(max-width:520px){.accent-top{width:72px;height:72px;right:-25px;top:-26px}.accent-bottom{width:28px;height:28px;left:16px;bottom:16px}.greeting-card.artistic .accent-top{width:68px;height:68px;right:-18px;top:-18px}}
+@keyframes accentTurn{from{rotate:0deg}to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.accent-shape{animation:none!important}}
+
+/* v0.8 — playful colour mixer + style-specific floating motifs */
+.palette-controls{background:#f7f6f2;border:1px solid #e6e1d7;padding:14px;border-radius:8px}
+.harmony-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.harmony-heading .field-label{margin:0}
+.harmony-picker{display:flex;gap:7px;flex-wrap:wrap}
+.harmony-option{width:40px;height:40px;border:1px solid transparent;border-radius:8px;background:#fff;display:grid;place-items:center;padding:2px;cursor:pointer;transition:transform .16s,border-color .16s,box-shadow .16s}
+.harmony-option:hover{transform:translateY(-2px)}
+.harmony-option.selected{border-color:#20264b;box-shadow:0 0 0 1px #20264b inset}
+.harmony-option svg{width:35px;height:35px}
+.harmony-option .wheel{fill:#f4f3ef;stroke:#b8b8b2;stroke-width:1.2}
+.harmony-option .dot{fill:#20264b;stroke:#fff;stroke-width:.7}
+.palette-hint{font-size:9px;color:#898b85;margin:8px 0 0}
+.palette-swatches{height:13px;gap:5px;margin-top:10px}
+.palette-swatches span{border-radius:3px}
+.greeting-card.palette-active{background:var(--palette-bg)!important;transition:background .3s ease,color .3s ease}
+.greeting-card.palette-active:before,.greeting-card.palette-active .card-border{border-color:var(--palette-line)!important}
+.greeting-card.palette-active .card-title,.greeting-card.palette-active .card-message{color:var(--palette-text)!important}
+.greeting-card.palette-active .card-title i,.greeting-card.palette-active .card-decoration{color:var(--palette-accent)!important}
+.greeting-card.palette-active .card-topline,.greeting-card.palette-active .card-footer,.greeting-card.palette-active .card-signoff span{color:var(--palette-line)!important}
+.greeting-card.palette-active .card-photo{border-color:var(--palette-line)!important}
+.snowfall span{font-size:14px!important;opacity:.72;animation-name:snowDrift;animation-timing-function:linear}
+.greeting-card.classic .snowfall span{font-family:Georgia,serif}
+.greeting-card.modern .snowfall span{font-family:Arial,sans-serif}
+.greeting-card.playful .snowfall span{font-weight:900}
+.greeting-card.artistic .snowfall span{font-family:Georgia,serif}
+@media(max-width:520px){.harmony-option{width:37px;height:37px}.harmony-option svg{width:32px;height:32px}}
+
+/* v0.11 — smaller graphic accents with slow, subtle rotation */
+
+/* v0.13 — selectable main/background colour */
+.palette-swatches button{flex:1;min-width:0;height:14px;border:1px solid #00000018;border-radius:4px;padding:0;cursor:pointer;position:relative;transition:transform .15s,box-shadow .15s}
+.palette-swatches button:hover{transform:translateY(-2px)}
+.palette-swatches button.selected{outline:2px solid #26334a;outline-offset:2px}
+.palette-swatches button.selected:after{content:"";position:absolute;inset:3px;border:1px solid #ffffffaa;border-radius:2px}
+.palette-hint{line-height:1.4}
+
+
+/* v0.15 — Adobe-inspired harmony icons with colour-coded nodes */
+.harmony-option{width:48px;height:48px;border-radius:10px;background:#f7f7f5;border:1px solid transparent;padding:4px}
+.harmony-option:hover{background:#fff;transform:translateY(-2px)}
+.harmony-option.selected{background:#fff;border:2px solid #20264b;box-shadow:0 0 0 1px #20264b inset}
+.harmony-option svg{width:38px;height:38px;overflow:visible}
+.harmony-option .guide{fill:none;stroke:#d9dcda;stroke-width:5}
+.harmony-option .spoke{fill:none;stroke:#242a2a;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+.harmony-option .node{stroke:#fff;stroke-width:1.1}
+.harmony-option .node-a{fill:#e98a76}.harmony-option .node-b{fill:#e8c66e}.harmony-option .node-c{fill:#6da99a}.harmony-option .node-d{fill:#7897d3}
+.harmony-option .hub{fill:#20264b;stroke:#fff;stroke-width:1.1}
+@media(max-width:520px){.harmony-option{width:43px;height:43px}.harmony-option svg{width:35px;height:35px}}
+
+
+/* v0.16 — choose a decorative shape and scale it */
+.shape-controls{margin-top:15px;padding-top:13px;border-top:1px solid #e4dfd5}
+.shape-heading,.shape-size-heading{display:flex;justify-content:space-between;align-items:center}
+.shape-heading .field-label{margin:0}.shape-count{font-size:9px;color:#92958e}
+.shape-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:9px}
+.shape-option{height:34px;min-width:0;border:1px solid transparent;border-radius:7px;background:#fff;display:grid;place-items:center;cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
+.shape-option:hover{transform:translateY(-2px);background:#fff}
+.shape-option.selected{border:2px solid #20264b;background:#fff;box-shadow:0 0 0 1px #20264b inset}
+.shape-icon{display:block;width:19px;height:19px;background:#e9a76e;color:#e9a76e}
+.icon-star{clip-path:polygon(50% 0,61% 36%,100% 50%,61% 64%,50% 100%,39% 64%,0 50%,39% 36%)}
+.icon-circle{border-radius:50%}.icon-diamond{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.icon-square{clip-path:inset(0)}.icon-rounded{border-radius:6px}.icon-triangle{clip-path:polygon(50% 0,100% 100%,0 100%)}
+.icon-heart{background:none;font-size:22px;line-height:18px;text-align:center}.icon-flower{background:none;font-size:23px;line-height:18px;text-align:center}
+.icon-snowflake{background:none;font-size:22px;line-height:18px;text-align:center}.icon-burst{clip-path:polygon(50% 0,60% 30%,85% 10%,75% 40%,100% 50%,75% 60%,90% 90%,60% 75%,50% 100%,40% 75%,10% 90%,25% 60%,0 50%,25% 40%,10% 10%,40% 30%)}
+.icon-cross{clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%)}
+.icon-dots{background:radial-gradient(circle at 25% 25%,#e9a76e 0 3px,transparent 3.5px),radial-gradient(circle at 75% 25%,#e9a76e 0 3px,transparent 3.5px),radial-gradient(circle at 25% 75%,#e9a76e 0 3px,transparent 3.5px),radial-gradient(circle at 75% 75%,#e9a76e 0 3px,transparent 3.5px)}
+.shape-size-heading{margin-top:13px;font-size:10px;font-weight:700;color:#53645a}.shape-size-heading output{font-variant-numeric:tabular-nums;color:#26332e}
+.shape-size-slider{appearance:none;width:100%;height:6px;border-radius:20px;background:#deded7;outline:none;padding:0!important;border:0!important;cursor:pointer;margin:10px 0 0}
+.shape-size-slider::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:#fff;border:3px solid #26332e;box-shadow:0 1px 4px #0002}
+.shape-size-slider::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid #26332e;box-shadow:0 1px 4px #0002}
+/* User-selected shape overrides the default motif of each card style. */
+.greeting-card.shape-star .accent-shape{clip-path:polygon(50% 0,61% 36%,100% 50%,61% 64%,50% 100%,39% 64%,0 50%,39% 36%);border-radius:0;background-image:none}
+.greeting-card.shape-circle .accent-shape{clip-path:none;border-radius:50%;background-image:none}
+.greeting-card.shape-diamond .accent-shape{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);border-radius:0;background-image:none}
+.greeting-card.shape-square .accent-shape{clip-path:none;border-radius:0;background-image:none}
+.greeting-card.shape-rounded .accent-shape{clip-path:none;border-radius:22%;background-image:none}
+.greeting-card.shape-triangle .accent-shape{clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0;background-image:none}
+.greeting-card.shape-heart .accent-shape{clip-path:polygon(50% 94%,42% 87%,15% 62%,3% 43%,3% 27%,12% 13%,28% 9%,42% 18%,50% 29%,58% 18%,72% 9%,88% 13%,97% 27%,97% 43%,85% 62%,58% 87%);border-radius:0;background-image:none}
+.greeting-card.shape-flower .accent-shape{clip-path:polygon(50% 0,62% 28%,88% 12%,76% 40%,100% 50%,76% 60%,88% 88%,60% 76%,50% 100%,40% 76%,12% 88%,24% 60%,0 50%,24% 40%,12% 12%,40% 28%);border-radius:50%;background-image:none}
+.greeting-card.shape-snowflake .accent-shape{clip-path:none;border-radius:0;background:transparent!important;color:var(--card-accent);font-size:calc(88px * var(--shape-scale,1));}
+.greeting-card.shape-burst .accent-shape{clip-path:polygon(50% 0,60% 30%,85% 10%,75% 40%,100% 50%,75% 60%,90% 90%,60% 75%,50% 100%,40% 75%,10% 90%,25% 60%,0 50%,25% 40%,10% 10%,40% 30%);border-radius:0;background-image:none}
+.greeting-card.shape-cross .accent-shape{clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%);border-radius:0;background-image:none}
+.greeting-card.shape-dots .accent-shape{clip-path:none;border-radius:50%;background-color:transparent!important;background-image:radial-gradient(var(--card-accent) 22%,transparent 24%);background-size:16px 16px}
+.greeting-card .accent-shape{scale:var(--shape-scale,1);transform-origin:center;}
+.greeting-card.shape-snowflake .accent-shape:before{content:'❄';position:absolute;inset:0;display:grid;place-items:center;color:var(--card-accent);font-size:inherit}
+@media(max-width:520px){.shape-grid{gap:5px}.shape-option{height:32px}}
+
+/* v0.17 — cleaner control layout and Christmas-specific decoration set */
+.from-field{margin-bottom:18px}
+.design-tools-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start;margin-bottom:22px}
+.design-tools-grid .palette-controls,.design-tools-grid .shape-controls{min-width:0;height:100%;margin:0}
+.design-tools-grid .shape-controls{padding:16px;background:#f7f6f2;border:1px solid #e6e1d7;border-radius:8px}
+.design-tools-grid .shape-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.design-tools-grid .shape-option{height:48px;border-radius:9px}
+.design-tools-grid .shape-icon{width:auto;height:auto;background:none!important;color:inherit;font-size:25px;line-height:1}
+.design-tools-grid .shape-size-heading{margin-top:16px}
+.harmony-option[data-harmony="analogous"] .node{fill:#e9a76e}
+.harmony-option[data-harmony="complementary"] .node{fill:#e98a76}
+.harmony-option[data-harmony="split"] .node-a{fill:#e98a76}
+.harmony-option[data-harmony="split"] .node-b{fill:#e8c66e}
+.harmony-option[data-harmony="split"] .node-c{fill:#6da99a}
+.harmony-option[data-harmony="triadic"] .node-a{fill:#e98a76}
+.harmony-option[data-harmony="triadic"] .node-b{fill:#e8c66e}
+.harmony-option[data-harmony="triadic"] .node-c{fill:#6da99a}
+.harmony-option[data-harmony="tetradic"] .node-a{fill:#e98a76}
+.harmony-option[data-harmony="tetradic"] .node-b{fill:#e8c66e}
+.harmony-option[data-harmony="tetradic"] .node-c{fill:#6da99a}
+.harmony-option[data-harmony="tetradic"] .node-d{fill:#7897d3}
+.harmony-option[data-harmony="mono"] .node{fill:#7897d3}
+/* Christmas decorations use the selected palette accent, not generic geometric blocks. */
+.greeting-card.shape-ornament .accent-shape{width:var(--ornament-size,74px);height:var(--ornament-size,74px);border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffffff88,transparent 25%),var(--card-accent)!important;border:2px solid #ffffff88;clip-path:none}
+.greeting-card.shape-ornament .accent-top:before{content:"";position:absolute;left:42%;top:-7px;width:16%;height:9px;background:#d7c18c;border:1px solid #fff8}
+.greeting-card.shape-ornament .accent-shape.accent-bottom{width:calc(var(--ornament-size,74px)*.48);height:calc(var(--ornament-size,74px)*.48)}
+.greeting-card.shape-star .accent-shape:before{content:"✦"}
+.greeting-card.shape-sparkle .accent-shape:before{content:"✳"}
+.greeting-card.shape-snowflake .accent-shape:before{content:"❄"}
+.greeting-card.shape-crystal .accent-shape:before{content:"❅"}
+.greeting-card.shape-reindeer .accent-shape:before{content:"🦌"}
+.greeting-card.shape-snowman .accent-shape:before{content:"⛄"}
+.greeting-card.shape-gift .accent-shape:before{content:"🎁"}
+.greeting-card.shape-bell .accent-shape:before{content:"🔔"}
+.greeting-card.shape-candy .accent-shape:before{content:"🍬"}
+.greeting-card.shape-holly .accent-shape:before{content:"❧"}
+.greeting-card.shape-sinterklaas .accent-shape:before{content:"🎅"}
+.greeting-card[class*="shape-"]:not(.shape-ornament) .accent-shape{display:grid;place-items:center;background:transparent!important;clip-path:none;border-radius:0;color:var(--card-accent);font-size:calc(76px * var(--shape-scale,1));line-height:1}
+.greeting-card[class*="shape-"]:not(.shape-ornament) .accent-shape:before{position:absolute;inset:0;display:grid;place-items:center;color:var(--card-accent);font-size:inherit;text-shadow:0 1px 1px #0001}
+.greeting-card[class*="shape-"]:not(.shape-ornament) .accent-bottom{font-size:calc(34px * var(--shape-scale,1))}
+@media(max-width:850px){.design-tools-grid{grid-template-columns:1fr 1fr;gap:12px}}
+@media(max-width:600px){.design-tools-grid{grid-template-columns:1fr}.design-tools-grid .shape-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.design-tools-grid .shape-option{height:42px}}
+
+
+/* v0.18 — bespoke editorial Christmas motifs, replacing emoji-style clip art */
+.shape-option{background:#fff;border:1px solid #e7e1d7;border-radius:10px;transition:background .2s,border-color .2s,transform .2s}
+.shape-option:hover{transform:translateY(-2px);background:#fffdf8}
+.shape-option.selected{background:#fffdf8;border:1.5px solid #263052;box-shadow:0 0 0 1px #263052 inset}
+.shape-icon{width:27px;height:27px;display:block;overflow:visible;fill:none;stroke:#b77e52;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.shape-option.selected .shape-icon{stroke:#263052}
+/* Card motifs use restrained typographic marks rather than stock emoji artwork. */
+.greeting-card.shape-ornament .accent-shape:before{content:"";position:absolute;inset:14%;border:1.5px solid currentColor;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff9 0 8%,transparent 9%)}
+.greeting-card.shape-star .accent-shape:before{content:"✦"}
+.greeting-card.shape-sparkle .accent-shape:before{content:"✳"}
+.greeting-card.shape-snowflake .accent-shape:before{content:"❄"}
+.greeting-card.shape-crystal .accent-shape:before{content:"❅"}
+.greeting-card.shape-candy .accent-shape:before{content:"⌁";transform:rotate(-35deg)}
+.greeting-card.shape-holly .accent-shape:before{content:"❧"}
+.greeting-card.shape-bow .accent-shape:before{content:"⋈"}
+.greeting-card.shape-bell .accent-shape:before{content:"♧"}
+.greeting-card.shape-pine .accent-shape:before{content:"♠";transform:rotate(180deg)}
+.greeting-card.shape-dots .accent-shape:before{content:"⁙"}
+.greeting-card.shape-antler .accent-shape:before{content:"Y";font-family:Georgia,serif;font-weight:400}
+.greeting-card[class*="shape-"]:not(.shape-ornament) .accent-shape{font-family:Georgia,serif;font-weight:400}
+
+.greeting-card .accent-top{rotate:var(--shape-rotation,0deg);translate:var(--shape-offset,0px) 0}
+.greeting-card .accent-bottom{rotate:calc(var(--shape-rotation,0deg) * -1);translate:calc(var(--shape-offset,0px) * -1) 0}
+
+/* v0.20 decoration finish controls */
+.greeting-card .accent-shape{opacity:var(--shape-opacity,.92)}
+.outline-toggle{display:flex;align-items:center;gap:10px;margin-top:13px;padding:10px 12px;border:1px solid #e7e1d7;border-radius:10px;font-size:13px;color:#34364a;cursor:pointer}
+.outline-toggle input{accent-color:#263052;width:16px;height:16px}
+.outline-toggle span{display:flex;flex-direction:column;gap:2px}
+.outline-toggle small{font-size:11px;color:#898797}
+.greeting-card.outline-decorations .accent-shape{background:transparent!important;opacity:1;border:1.8px solid var(--card-accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--card-accent) 45%,transparent)}
+.greeting-card.outline-decorations .accent-shape:before{color:transparent!important;-webkit-text-fill-color:transparent;-webkit-text-stroke:1.8px var(--card-accent);text-shadow:none!important}
+.greeting-card.outline-decorations.shape-snowflake .accent-shape,.greeting-card.outline-decorations.shape-crystal .accent-shape{border:0;box-shadow:none}
